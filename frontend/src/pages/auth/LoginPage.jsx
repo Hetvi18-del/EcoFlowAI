@@ -157,7 +157,7 @@ export default function LoginPage() {
           transition={{ delay: 0.3 }}
           className="text-center text-xs text-gray-400 mt-6"
         >
-          Powered by <span className="text-primary-600 font-semibold">IBM Granite AI</span> &amp; IBM watsonx.ai
+          Powered by <span className="text-primary-600 font-semibold">EcoFlow AI</span> 
         </motion.p>
       </div>
     </div>
