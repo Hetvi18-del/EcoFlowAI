@@ -121,7 +121,7 @@ export default function SubmitComplaint() {
       <div className="max-w-2xl mx-auto">
         <div className="mb-6">
           <h2 className="page-title">Submit Complaint</h2>
-          <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">Report waste management issues in your area. IBM Granite AI will auto-categorize your complaint.</p>
+          <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">Report waste management issues in your area. EcoFlow AI will auto-categorize your complaint.</p>
         </div>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">

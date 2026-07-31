@@ -20,9 +20,9 @@ const SUGGESTIONS = [
 ];
 
 const LANGUAGE_OPTIONS = [
-  { value: 'en', label: '🇬🇧 English' },
-  { value: 'gu', label: '🇮🇳 Gujarati' },
-  { value: 'hi', label: '🇮🇳 Hindi' },
+  { value: 'en', label: ' English' },
+  { value: 'gu', label: ' Gujarati' },
+  { value: 'hi', label: ' Hindi' },
 ];
 
 export default function AIChat() {
@@ -30,7 +30,7 @@ export default function AIChat() {
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      content: `Namaste! I'm EcoFlow AI Assistant, powered by IBM Granite. I can help you with waste segregation, complaint guidance, collection schedules, and Gujarat's waste management policies. How can I help you today? 🌿`,
+      content: `Namaste! I'm EcoFlow AI Assistant. I can help you with waste segregation, complaint guidance, collection schedules, and Gujarat's waste management policies. How can I help you today? 🌿`,
       timestamp: new Date(),
     },
   ]);
@@ -89,7 +89,7 @@ export default function AIChat() {
             </div>
             <div>
               <p className="font-semibold text-gray-900 dark:text-white">EcoFlow AI Assistant</p>
-              <p className="text-xs text-primary-600">Powered by IBM Granite LLM</p>
+              <p className="text-xs text-primary-600">Powered by EcoFlow AI</p>
             </div>
           </div>
           <div className="flex items-center gap-2">

@@ -253,7 +253,7 @@ export default function AdminDashboard() {
             <div className="flex items-center justify-between mb-3">
               <h3 className="section-header flex items-center gap-2">
                 <Sparkles className="text-primary-600" size={18} />
-                IBM Granite AI Summary
+                EcoFlow AI Summary
               </h3>
               <button
                 onClick={fetchAISummary}
@@ -278,7 +278,7 @@ export default function AdminDashboard() {
                   <Sparkles className="text-primary-500" size={22} />
                 </div>
                 <p className="text-sm text-gray-500 dark:text-gray-400 max-w-xs">
-                  Click <strong>Generate</strong> to get a real-time AI-powered daily summary using IBM Granite LLM.
+                  Click <strong>Generate</strong> to get a real-time AI-powered daily summary using EcoFlow AI.
                 </p>
               </div>
             )}
@@ -294,7 +294,7 @@ export default function AdminDashboard() {
                 { label: 'Complaints',  icon: AlertCircle,  href: '/admin/complaints',color: 'bg-amber-500',  desc: 'Manage & assign' },
                 { label: 'Users',       icon: Users,        href: '/admin/users',     color: 'bg-purple-500', desc: 'Citizens, workers, drivers' },
                 { label: 'Vehicles',    icon: Car,          href: '/admin/vehicles',  color: 'bg-cyan-500',   desc: 'Fleet management' },
-                { label: 'AI Chat',     icon: Sparkles,     href: '/ai-chat',         color: 'bg-indigo-500', desc: 'IBM Granite assistant' },
+                { label: 'AI Chat',     icon: Sparkles,     href: '/ai-chat',         color: 'bg-indigo-500', desc: 'EcoFlow AI assistant' },
               ].map(({ label, icon: Icon, href, color, desc }) => (
                 <Link
                   key={label}

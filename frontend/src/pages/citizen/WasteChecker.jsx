@@ -74,7 +74,7 @@ export default function WasteChecker() {
             <Sparkles className="text-primary-600" size={24} />
             AI Waste Segregation Checker
           </h2>
-          <p className="text-gray-500 text-sm mt-1">Upload an image of waste or enter the waste type to get AI-powered segregation guidance powered by IBM Granite Vision.</p>
+          <p className="text-gray-500 text-sm mt-1">Upload an image of waste or enter the waste type to get AI-powered segregation guidance powered by EcoFlow AI Vision.</p>
         </div>
 
         {/* Mode Toggle */}
@@ -118,7 +118,7 @@ export default function WasteChecker() {
 
             <button onClick={handleClassify} disabled={!image || loading} className="btn-primary w-full flex items-center justify-center gap-2">
               {loading ? <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin" /> : <Sparkles size={18} />}
-              {loading ? 'Analyzing with IBM Granite AI...' : 'Classify Waste'}
+              {loading ? 'Analyzing with EcoFlow AI...' : 'Classify Waste'}
             </button>
 
             {/* Result */}

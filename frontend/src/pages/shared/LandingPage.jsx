@@ -12,7 +12,7 @@ import {
 
 export default function LandingPage() {
   const features = [
-    { icon: Sparkles, title: 'IBM Granite AI', desc: 'Complaint analysis, waste classification, and smart routing powered by IBM watsonx.ai' },
+    { icon: Sparkles, title: 'EcoFlow AI', desc: 'Complaint analysis, waste classification, and smart routing powered by EcoFlow AI' },
     { icon: Truck, title: 'Live Tracking', desc: 'Real-time GPS tracking of garbage trucks and optimized route planning' },
     { icon: Recycle, title: 'Waste Segregation', desc: 'AI-powered waste classification and segregation guidance in Gujarati, Hindi, English' },
     { icon: BarChart3, title: 'Ward Analytics', desc: 'Real-time dashboards, heatmaps, and AI predictions for municipal officers' },
@@ -52,7 +52,7 @@ export default function LandingPage() {
       <section className="px-6 lg:px-16 py-20 lg:py-32 text-center">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 bg-primary-900/50 border border-primary-800 px-4 py-2 rounded-full text-sm text-primary-300 mb-6">
-            <Sparkles size={14} /> Gujarat Hackathon 2026 — Challenge 18
+            <Sparkles size={14} /> AI Powered Smart Waste Management
           </div>
           <h1 className="text-4xl lg:text-7xl font-black text-white mb-6 leading-tight">
             EcoFlow AI
@@ -61,7 +61,7 @@ export default function LandingPage() {
           </h1>
           <p className="text-lg lg:text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed">
             AI-powered Municipal Solid Waste Management System for Gujarat&apos;s urban municipalities.
-            Route optimization, smart segregation, citizen complaints, and ward analytics — all powered by IBM Granite AI.
+            Route optimization, smart segregation, citizen complaints, and ward analytics — all powered by EcoFlow AI.
           </p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
             <Link to="/signup" className="bg-primary-600 hover:bg-primary-500 text-white font-bold px-8 py-4 rounded-2xl transition-all flex items-center gap-2 text-lg shadow-lg hover:shadow-primary-900/50">
@@ -139,7 +139,7 @@ export default function LandingPage() {
       <section className="px-6 lg:px-16 py-16 text-center">
         <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} className="max-w-2xl mx-auto">
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Transform Waste Management?</h2>
-          <p className="text-gray-400 mb-8">Join Gujarat&apos;s smart waste management revolution powered by IBM Granite AI</p>
+          <p className="text-gray-400 mb-8">Join Gujarat&apos;s smart waste management revolution powered by EcoFlow AI</p>
           <Link to="/signup" className="inline-flex items-center gap-2 bg-primary-600 hover:bg-primary-500 text-white font-bold px-10 py-4 rounded-2xl transition-all text-lg shadow-lg">
             Get Started Free <ArrowRight size={20} />
           </Link>
@@ -148,8 +148,8 @@ export default function LandingPage() {
 
       {/* Footer */}
       <footer className="border-t border-white/10 px-6 lg:px-16 py-8 text-center text-gray-500 text-sm">
-        <p>© 2026 EcoFlow AI — Gujarat Hackathon Challenge 18</p>
-        <p className="mt-1">Powered by <span className="text-primary-400">IBM Granite AI</span> &amp; IBM watsonx.ai</p>
+        <p>© 2026 EcoFlow AI — Smart Waste Management</p>
+        <p className="mt-1">Powered by <span className="text-primary-400">EcoFlow AI</span></p>
       </footer>
     </div>
   );

@@ -42,7 +42,12 @@ const createComplaint = async (req, res, next) => {
       logger.warn(`AI analysis failed for complaint: ${aiErr.message}`);
     }
 
+    const ticketId = `ECF-${Date.now().toString(36).toUpperCase()}-${Math.random()
+      .toString(36)
+      .substring(2, 6)
+      .toUpperCase()}`;
     const complaint = await Complaint.create({
+      ticketId,
       citizen: req.user._id,
       title,
       description,
@@ -55,7 +60,7 @@ const createComplaint = async (req, res, next) => {
       language,
       aiMetadata,
       isEmergency: aiMetadata.autoUrgency === 'critical',
-    });
+  });
 
     // Classify uploaded images with AI
     if (images.length > 0) {
